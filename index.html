@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf7ee" />
+    <meta
+      name="description"
+      content="A little curiosity. A whole lot of play. Explore Little Wonder's sample collection of thoughtfully chosen toys."
+    />
+    <title>Little Wonder — Big adventures start small</title>
+    <link rel="icon" href="assets/star.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="src/styles.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      Small toys. Big imaginations. <span aria-hidden="true">✦</span> A little
+      wonder in every day.
+    </div>
+    <header class="site-header wrap">
+      <a class="brand" href="#" aria-label="Little Wonder home"
+        ><span class="brand-mark" aria-hidden="true">✳</span
+        ><span
+          >little wonder<span class="brand-caption"
+            >A HAPPY PLACE TO PLAY</span
+          ></span
+        ></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#collection">Shop toys</a
+        ><a href="#why-play">Our kind of play</a>
+      </nav>
+      <button
+        class="bag-button"
+        id="open-bag"
+        type="button"
+        aria-haspopup="dialog"
+      >
+        <svg
+          width="20"
+          height="22"
+          viewBox="0 0 24 26"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M4 8h16l2 16H2L4 8Z"
+            stroke="currentColor"
+            stroke-width="1.7"
+          />
+          <path
+            d="M8 9V6a4 4 0 0 1 8 0v3"
+            stroke="currentColor"
+            stroke-width="1.7"
+          /></svg
+        ><span>Bag</span><span id="bag-count" class="bag-count">0</span>
+      </button>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span aria-hidden="true">✦</span> MADE FOR LITTLE DAYDREAMERS
+          </p>
+          <h1 id="hero-title">
+            Small toys.<br />
+            <span>Endless</span><br />possibilities.
+          </h1>
+          <p class="hero-description">
+            For the builders, the dreamers, the “just one more minute” players.
+            Find their next big little adventure.
+          </p>
+          <a class="button primary" href="#collection"
+            >Let’s play <span aria-hidden="true">↗</span></a
+          >
+          <p class="hero-note">
+            <span aria-hidden="true">〰</span> A little less screen. A little
+            more wonder.
+          </p>
+        </div>
+        <div class="hero-art">
+          <span class="art-caption">LET CURIOSITY LEAD THE WAY</span
+          ><span class="art-star star-one" aria-hidden="true">✦</span
+          ><span class="art-star star-two" aria-hidden="true">✳</span>
+          <div class="orbit" aria-hidden="true"></div>
+          <svg
+            class="hero-toy hero-bear"
+            viewBox="0 0 240 240"
+            role="img"
+            aria-label="Illustrated honey-colored teddy bear"
+          >
+            <use href="assets/toys.svg#bear" /></svg
+          ><svg
+            class="hero-toy hero-blocks"
+            viewBox="0 0 240 240"
+            aria-hidden="true"
+          >
+            <use href="assets/toys.svg#blocks" /></svg
+          ><svg
+            class="hero-toy hero-rainbow"
+            viewBox="0 0 240 240"
+            aria-hidden="true"
+          >
+            <use href="assets/toys.svg#rainbow" />
+          </svg>
+          <div class="play-sticker">
+            100%<br /><span>powered by<br />imagination</span>
+          </div>
+          <span class="art-bottom" aria-hidden="true"
+            >GOOD THINGS COME IN PLAYFUL PACKAGES</span
+          >
+        </div>
+      </section>
+      <div class="play-strip" aria-hidden="true">
+        <span>Built for little hands</span><b>✳</b
+        ><span>Made for big ideas</span><b>✳</b
+        ><span>More moments of wonder</span><b>✳</b><span>Let them play</span>
+      </div>
+      <section
+        class="collection wrap"
+        id="collection"
+        aria-labelledby="collection-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE GOOD STUFF</p>
+            <h2 id="collection-title">Their new favorite thing.</h2>
+          </div>
+          <p>A world of play, just waiting to happen.</p>
+        </div>
+        <div class="catalog-toolbar">
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter toys by category"
+          >
+            <button type="button" data-category="All" aria-pressed="true">
+              All toys</button
+            ><button
+              type="button"
+              data-category="Build & create"
+              aria-pressed="false"
+            >
+              Build & create</button
+            ><button
+              type="button"
+              data-category="Cuddle & love"
+              aria-pressed="false"
+            >
+              Cuddle & love</button
+            ><button
+              type="button"
+              data-category="Imagine & explore"
+              aria-pressed="false"
+            >
+              Imagine & explore</button
+            ><button
+              type="button"
+              data-category="Learn & discover"
+              aria-pressed="false"
+            >
+              Learn & discover
+            </button>
+          </div>
+          <p id="results-count" role="status">8 little wonders</p>
+        </div>
+        <div class="product-grid" id="products"></div>
+        <noscript
+          ><p>
+            Turn on JavaScript to explore the sample catalog and try the demo
+            shopping bag.
+          </p></noscript
+        >
+      </section>
+      <section class="why-play wrap" id="why-play">
+        <div class="why-art" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow">LESS ORDINARY. MORE EXTRAORDINARY.</p>
+          <h2>Play is a little thing<br />that means everything.</h2>
+          <p>
+            A tower that touches the moon. A bear who knows every secret. We
+            believe the best toys leave room for a child’s own story.
+          </p>
+          <a class="text-link" href="#collection"
+            >Find a little inspiration <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <span class="handwritten" aria-hidden="true"
+          >Let little<br />minds wander. ↗</span
+        >
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="brand" href="#"
+        ><span class="brand-mark" aria-hidden="true">✳</span>little wonder</a
+      >
+      <p>A sample store. A very real love of play.</p>
+      <a href="#collection">Back to the toys ↑</a
+      ><small
+        >© <span id="year">2026</span> Little Wonder · Demo storefront. No
+        purchases or payments.</small
+      >
+    </footer>
+    <dialog id="bag-dialog" aria-labelledby="bag-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow">A LITTLE JOY, BAGGED UP</p>
+          <h2 id="bag-title">Your play bag</h2>
+        </div>
+        <button
+          id="close-bag"
+          class="icon-button"
+          type="button"
+          aria-label="Close shopping bag"
+        >
+          ×
+        </button>
+      </div>
+      <p class="demo-note">
+        Just for fun: this demo bag resets when you refresh. No purchases or
+        payments.
+      </p>
+      <p id="bag-status" role="status" aria-atomic="true" class="sr-only"></p>
+      <div id="bag-items"></div>
+      <div class="bag-summary">
+        <span>Subtotal</span><strong id="subtotal">$0.00</strong>
+      </div>
+      <button id="keep-playing" class="button primary" type="button">
+        Keep exploring <span aria-hidden="true">↗</span>
+      </button>
+    </dialog>
+    <p class="toast" id="cart-status" role="status" aria-atomic="true"></p>
+  </body>
+</html>
